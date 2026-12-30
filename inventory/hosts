@@ -1,0 +1,5 @@
+[webservers]
+keerthi ansible_host=192.168.1.40 ansible_user=ansible
+
+[webservers:vars]
+ansible_become=true
