@@ -1,7 +1,7 @@
 
 ---
 - name: Linux Users Lifecycle Management
-  hosts: linux_targets
+  hosts: keerthi
   become: true
   gather_facts: false
 
