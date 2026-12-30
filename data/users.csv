@@ -1,10 +1,10 @@
 username,full_name,state,groups,sudo_profile,login_shell,public_key_file
 ravi,Ravi Kumar,present,developers,none,/sbin/nologin,keys/ravi.pub
-tharun,Tharun Kumar,disabled,devops,none,/bin/bash,keys/tharun.pub
+tharun,Tharun Kumar,present,devops,none,/bin/bash,keys/tharun.pub
 ram,Abhi Ram,present,webadmins,none,/bin/bash,keys/ram.pub
 john,John White,present,angeles,none,/bin/bash,keys/john.pub
 ronny,Ronny Romeo,present,angeles,none,/bin/bash,keys/ronny.pub
 jacks,Jacks Deniel,present,secops,none,/bin/bash,keys/jacks.pub
 jane,Jane Rose,present,secops,none,/bin/bash,keys/jane.pub
 sarah,Sarah Lee,present,angeles,none,/bin/bash,keys/sarah.pub
-sindhu,Sindhu Student,disabled,student,none,/bin/bash,keys/sindhu.pub
+sindhu,Sindhu Student,present,student,none,/bin/bash,keys/sindhu.pub
